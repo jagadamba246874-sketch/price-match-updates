@@ -1,7 +1,7 @@
 {
- "code": 5,
- "name": "2.4",
- "notes": "Wider SKU box, normal Excel lines, order columns: SKU Code, Name, Quantity",
- "size": 2426180,
- "sha256": "bd5b4c87f01c1e5fcc548aba0e8b6e3a14c06c55372a5f6e79668cef3d03d867"
+ "code": 7,
+ "name": "2.6",
+ "notes": "Sort photos for me with Claude, AI settings, Upload rate list, better name search",
+ "size": 2467332,
+ "sha256": "585dfe20f0058cb323bc4929a2cf867b5e61961ec4c62c46b7c344fa1804644a"
 }
