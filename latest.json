@@ -1,7 +1,7 @@
 {
- "code": 4,
- "name": "2.3",
- "notes": "Orders, Submit Purchases, EOL, Returns, Search, Excel sharing and Google Drive backup",
+ "code": 5,
+ "name": "2.4",
+ "notes": "Wider SKU box, normal Excel lines, order columns: SKU Code, Name, Quantity",
  "size": 2426180,
- "sha256": "124eb05ce3370c459e7e2c1c218e2ec4338a84ba80a6787a82fee44b3ea0c030"
+ "sha256": "bd5b4c87f01c1e5fcc548aba0e8b6e3a14c06c55372a5f6e79668cef3d03d867"
 }
